@@ -10,8 +10,6 @@ Automotive HMI & cockpit interaction design. I build tools for exploring driving
 
 [Open the live tool ↗](https://www.drivescenestudio.com/)
 
-[![SR background used in a cockpit interface concept](https://raw.githubusercontent.com/Paxton0209/DriveScene-Studio/main/cockpit-in-context-r39.png)](https://www.drivescenestudio.com/)
-
 | Project | What it does | Source |
 | --- | --- | --- |
 | [Dashline](https://paxton0209.github.io/Dashline/) | Rule-based icon system for automotive cockpits | [GitHub](https://github.com/Paxton0209/Dashline) |
